@@ -1,9 +1,13 @@
+package src;
+import java.lang.*;
+import java.util.*;
+
 import Java_124;
 import Java_160;
 import Java_71;
 
 
-public class Run_test {
+class Run_test {
     public static void main(String[] args) {
         Solution124 s = new Solution124();
         List<Boolean> correct = Arrays.asList(
