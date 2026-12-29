@@ -6,5 +6,5 @@
 מה יש בכל תיקייה:
 - Java_XX.java: הפתרון הרשמי והטסטים הרשמיים, כמו שהם בדאטה סט. לא משנים אותם.
 - DELETE_analysis.txt: הניתוח שלנו לבעיה. אחרי שממלאים אותו, מורידים את DELETE_ מהשם, והוא נשאר בהגשה.
-- DELETE_wrong_programs.txt: תוכניות שגויות שהטסטים לא תופסים. צריך למלא.
-- DELETE_improved_tests.txt: טסטים שאנחנו מציעים להוסיף. לא חובה.
+- DELETE_wrong_programs.txt: תוכניות שגויות שהטסטים לא תופסים. צריך למלא. דוגמה: WrongFebruary124.java ו-WrongDecember124.java ב-Java-124.
+- DELETE_improved_tests.txt: טסטים שאנחנו מציעים להוסיף. לא חובה. דוגמה: ImprovedTests124.java ב-Java-124.

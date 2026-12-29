@@ -1,0 +1,63 @@
+problem,tests,line,code,change,result
+124,official,38,"if (month < 1 || month > 12) {",moved the boundary (< to <= or > to >=),killed
+124,official,38,"if (month < 1 || month > 12) {",moved the boundary (< to <= or > to >=),survived
+124,official,41,"if (Arrays.asList(1, 3, 5, 7, 8, 10, 12).contains(month) && (day < 1 || day > 31)) {",moved the boundary (< to <= or > to >=),killed
+124,official,41,"if (Arrays.asList(1, 3, 5, 7, 8, 10, 12).contains(month) && (day < 1 || day > 31)) {",moved the boundary (< to <= or > to >=),survived
+124,official,44,"if (Arrays.asList(4, 6, 9, 11).contains(month) && (day < 1 || day > 30)) {",moved the boundary (< to <= or > to >=),survived
+124,official,44,"if (Arrays.asList(4, 6, 9, 11).contains(month) && (day < 1 || day > 30)) {",moved the boundary (< to <= or > to >=),survived
+124,official,47,"if (month == 2 && (day < 1 || day > 29)) {",moved the boundary (< to <= or > to >=),survived
+124,official,47,"if (month == 2 && (day < 1 || day > 29)) {",moved the boundary (< to <= or > to >=),survived
+124,official,26,"while (!m.isEmpty() && m.charAt(0) == '0') {",made one condition always false,survived
+124,official,26,"while (!m.isEmpty() && m.charAt(0) == '0') {",made one condition always false,survived
+124,official,30,"while (!d.isEmpty() && d.charAt(0) == '0') {",made one condition always false,survived
+124,official,30,"while (!d.isEmpty() && d.charAt(0) == '0') {",made one condition always false,survived
+124,official,34,"while (!y.isEmpty() && y.charAt(0) == '0') {",made one condition always false,survived
+124,official,34,"while (!y.isEmpty() && y.charAt(0) == '0') {",made one condition always false,survived
+124,official,41,"if (Arrays.asList(1, 3, 5, 7, 8, 10, 12).contains(month) && (day < 1 || day > 31)) {",made one condition always false,killed
+124,official,44,"if (Arrays.asList(4, 6, 9, 11).contains(month) && (day < 1 || day > 30)) {",made one condition always false,killed
+124,official,47,"if (month == 2 && (day < 1 || day > 29)) {",made one condition always false,survived
+124,official,38,"if (month < 1 || month > 12) {",made one condition always false,killed
+124,official,38,"if (month < 1 || month > 12) {",made one condition always false,killed
+124,official,41,"if (Arrays.asList(1, 3, 5, 7, 8, 10, 12).contains(month) && (day < 1 || day > 31)) {",made one condition always false,killed
+124,official,41,"if (Arrays.asList(1, 3, 5, 7, 8, 10, 12).contains(month) && (day < 1 || day > 31)) {",made one condition always false,killed
+124,official,44,"if (Arrays.asList(4, 6, 9, 11).contains(month) && (day < 1 || day > 30)) {",made one condition always false,killed
+124,official,44,"if (Arrays.asList(4, 6, 9, 11).contains(month) && (day < 1 || day > 30)) {",made one condition always false,killed
+124,official,47,"if (month == 2 && (day < 1 || day > 29)) {",made one condition always false,survived
+124,official,47,"if (month == 2 && (day < 1 || day > 29)) {",made one condition always false,survived
+124,official,50,"return true;",returned false instead,killed
+124,official,39,"return false;",returned true instead,killed
+124,official,42,"return false;",returned true instead,killed
+124,official,45,"return false;",returned true instead,killed
+124,official,48,"return false;",returned true instead,survived
+124,official,52,"return false;",returned true instead,killed
+124,official+improved,38,"if (month < 1 || month > 12) {",moved the boundary (< to <= or > to >=),killed
+124,official+improved,38,"if (month < 1 || month > 12) {",moved the boundary (< to <= or > to >=),killed
+124,official+improved,41,"if (Arrays.asList(1, 3, 5, 7, 8, 10, 12).contains(month) && (day < 1 || day > 31)) {",moved the boundary (< to <= or > to >=),killed
+124,official+improved,41,"if (Arrays.asList(1, 3, 5, 7, 8, 10, 12).contains(month) && (day < 1 || day > 31)) {",moved the boundary (< to <= or > to >=),killed
+124,official+improved,44,"if (Arrays.asList(4, 6, 9, 11).contains(month) && (day < 1 || day > 30)) {",moved the boundary (< to <= or > to >=),killed
+124,official+improved,44,"if (Arrays.asList(4, 6, 9, 11).contains(month) && (day < 1 || day > 30)) {",moved the boundary (< to <= or > to >=),killed
+124,official+improved,47,"if (month == 2 && (day < 1 || day > 29)) {",moved the boundary (< to <= or > to >=),killed
+124,official+improved,47,"if (month == 2 && (day < 1 || day > 29)) {",moved the boundary (< to <= or > to >=),killed
+124,official+improved,26,"while (!m.isEmpty() && m.charAt(0) == '0') {",made one condition always false,survived
+124,official+improved,26,"while (!m.isEmpty() && m.charAt(0) == '0') {",made one condition always false,survived
+124,official+improved,30,"while (!d.isEmpty() && d.charAt(0) == '0') {",made one condition always false,survived
+124,official+improved,30,"while (!d.isEmpty() && d.charAt(0) == '0') {",made one condition always false,survived
+124,official+improved,34,"while (!y.isEmpty() && y.charAt(0) == '0') {",made one condition always false,survived
+124,official+improved,34,"while (!y.isEmpty() && y.charAt(0) == '0') {",made one condition always false,survived
+124,official+improved,41,"if (Arrays.asList(1, 3, 5, 7, 8, 10, 12).contains(month) && (day < 1 || day > 31)) {",made one condition always false,killed
+124,official+improved,44,"if (Arrays.asList(4, 6, 9, 11).contains(month) && (day < 1 || day > 30)) {",made one condition always false,killed
+124,official+improved,47,"if (month == 2 && (day < 1 || day > 29)) {",made one condition always false,killed
+124,official+improved,38,"if (month < 1 || month > 12) {",made one condition always false,killed
+124,official+improved,38,"if (month < 1 || month > 12) {",made one condition always false,killed
+124,official+improved,41,"if (Arrays.asList(1, 3, 5, 7, 8, 10, 12).contains(month) && (day < 1 || day > 31)) {",made one condition always false,killed
+124,official+improved,41,"if (Arrays.asList(1, 3, 5, 7, 8, 10, 12).contains(month) && (day < 1 || day > 31)) {",made one condition always false,killed
+124,official+improved,44,"if (Arrays.asList(4, 6, 9, 11).contains(month) && (day < 1 || day > 30)) {",made one condition always false,killed
+124,official+improved,44,"if (Arrays.asList(4, 6, 9, 11).contains(month) && (day < 1 || day > 30)) {",made one condition always false,killed
+124,official+improved,47,"if (month == 2 && (day < 1 || day > 29)) {",made one condition always false,killed
+124,official+improved,47,"if (month == 2 && (day < 1 || day > 29)) {",made one condition always false,killed
+124,official+improved,50,"return true;",returned false instead,killed
+124,official+improved,39,"return false;",returned true instead,killed
+124,official+improved,42,"return false;",returned true instead,killed
+124,official+improved,45,"return false;",returned true instead,killed
+124,official+improved,48,"return false;",returned true instead,killed
+124,official+improved,52,"return false;",returned true instead,killed
