@@ -13,7 +13,20 @@ This tool measures the quality of the hidden tests of three Java problems from t
 You need a JDK, version 17 or later. Run this from the main folder of the repository:
 
 ```
-java -cp lib/gson-2.13.2.jar ExtractJava.java
+java -cp lib/gson-2.13.2.jar src/ExtractJava.java
 ```
 
 It reads the dataset and saves each problem (prompt, solution and tests) in `extracted_java/<problem>/Main.java`. The JSON is read with the [Gson](https://github.com/google/gson) library (Apache License 2.0), which is included in `lib`.
+
+## Repository structure
+
+| Path | What it is |
+| --- | --- |
+| `data/` | The HumanEval-X Java dataset |
+| `problems/` | One folder per problem: solution, tests and our analysis |
+| `src/` | The code of the tool |
+| `lib/` | The Gson library |
+| `results/` | The output of the tool |
+| `report.txt`, `slides.txt`, `video.txt`, `pom.txt` | Placeholders for files that are still missing |
+
+The `.txt` files are placeholders in Hebrew. Each one says what goes there and what it should look like. Delete them before submission.

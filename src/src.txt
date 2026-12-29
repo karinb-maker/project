@@ -1,0 +1,16 @@
+כאן נמצא הקוד של הכלי.
+
+מה כבר יש:
+- ExtractJava.java: שולף את שלוש הבעיות מהדאטה סט. עובד.
+- Run_test.Java: ניסיון ראשון להריץ את הטסטים. עדיין לא מתקמפל.
+
+מה צריך לכתוב (לכל חלק יש קובץ הסבר):
+1. Main.txt
+2. RunTests.txt
+3. Coverage.txt
+4. MutationTesting.txt
+5. InputSpace.txt
+6. WrongPrograms.txt
+7. ResultsWriter.txt
+
+כשכותבים את הקוד, מחליפים כל קובץ txt בקובץ java עם אותו שם. אלה הצעות, ואפשר לחלק אחרת.

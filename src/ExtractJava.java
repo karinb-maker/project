@@ -16,7 +16,7 @@ public class ExtractJava {
     }
 
     public static void main(String[] args) throws IOException {
-        Path dataset = Path.of("humaneval_java.jsonl", "humaneval_java.jsonl");
+        Path dataset = Path.of("data", "humaneval_java.jsonl");
         Set<String> targets = Set.of("Java/71", "Java/124", "Java/160");
         Gson gson = new Gson();
         int count = 0;
