@@ -12,7 +12,7 @@ import java.util.List;
 public class MutationTesting {
 
     /** The problems to check. To add one, write its OfficialTests class and add its number here. */
-    static final String[] PROBLEMS = {"124"};
+    static final String[] PROBLEMS = {"71", "124", "160"};
 
     public static void main(String[] args) throws IOException, InterruptedException {
         List<String> mutantRows = new ArrayList<>();
@@ -75,6 +75,9 @@ public class MutationTesting {
         String name = mutator.substring(mutator.lastIndexOf('.') + 1);
         if (name.equals("ConditionalsBoundaryMutator")) return "moved the boundary (< to <= or > to >=)";
         if (name.startsWith("RemoveConditional")) return "made one condition always false";
+        if (name.equals("MathMutator")) return "changed the calculation (for example + to - or * to /)";
+        if (name.equals("IncrementsMutator")) return "changed ++ to -- or -- to ++";
+        if (name.equals("PrimitiveReturnsMutator")) return "returned 0 instead";
         if (name.equals("BooleanTrueReturnValsMutator")) return "returned true instead";
         if (name.equals("BooleanFalseReturnValsMutator")) return "returned false instead";
         return name;

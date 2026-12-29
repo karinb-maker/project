@@ -32,7 +32,7 @@ Linux or macOS:
 sh mvnw
 ```
 
-The first run needs an internet connection, because it downloads Maven and the libraries. The mutants are created by PIT (https://pitest.org), and the results are saved in `results/mutants.csv` and `results/mutation_summary.csv`. For now it covers Java/124.
+The first run needs an internet connection, because it downloads Maven and the libraries. The mutants are created by PIT (https://pitest.org), and the results are saved in `results/mutants.csv` and `results/mutation_summary.csv`. It covers all three problems.
 
 ## Repository structure
 

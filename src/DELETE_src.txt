@@ -2,8 +2,7 @@
 
 מה כבר יש:
 - ExtractJava.java: שולף את שלוש הבעיות מהדאטה סט. עובד.
-- Run_test.Java: ניסיון ראשון להריץ את הטסטים. עדיין לא מתקמפל.
-- MutationTesting.java: mutation testing עם PIT. עובד על 124. כדי להוסיף בעיה, כותבים לה OfficialTestsXX.java ומוסיפים את המספר שלה לרשימה PROBLEMS.
+- MutationTesting.java: mutation testing עם PIT. עובד על 71, 124 ו-160.
 
 מה צריך לכתוב (לכל חלק יש קובץ הסבר):
 1. DELETE_Main.txt

@@ -1,4 +1,26 @@
 problem,tests,line,code,change,result
+71,official,16,"if (a + b <= c || a + c <= b || b + c <= a) {",moved the boundary (< to <= or > to >=),killed
+71,official,16,"if (a + b <= c || a + c <= b || b + c <= a) {",moved the boundary (< to <= or > to >=),survived
+71,official,16,"if (a + b <= c || a + c <= b || b + c <= a) {",moved the boundary (< to <= or > to >=),survived
+71,official,16,"if (a + b <= c || a + c <= b || b + c <= a) {",changed the calculation (for example + to - or * to /),killed
+71,official,16,"if (a + b <= c || a + c <= b || b + c <= a) {",changed the calculation (for example + to - or * to /),killed
+71,official,16,"if (a + b <= c || a + c <= b || b + c <= a) {",changed the calculation (for example + to - or * to /),killed
+71,official,19,"double s = (a + b + c) / 2;",changed the calculation (for example + to - or * to /),killed
+71,official,19,"double s = (a + b + c) / 2;",changed the calculation (for example + to - or * to /),killed
+71,official,19,"double s = (a + b + c) / 2;",changed the calculation (for example + to - or * to /),killed
+71,official,20,"double area = Math.sqrt(s * (s - a) * (s - b) * (s - c));",changed the calculation (for example + to - or * to /),killed
+71,official,20,"double area = Math.sqrt(s * (s - a) * (s - b) * (s - c));",changed the calculation (for example + to - or * to /),killed
+71,official,20,"double area = Math.sqrt(s * (s - a) * (s - b) * (s - c));",changed the calculation (for example + to - or * to /),killed
+71,official,20,"double area = Math.sqrt(s * (s - a) * (s - b) * (s - c));",changed the calculation (for example + to - or * to /),killed
+71,official,20,"double area = Math.sqrt(s * (s - a) * (s - b) * (s - c));",changed the calculation (for example + to - or * to /),killed
+71,official,20,"double area = Math.sqrt(s * (s - a) * (s - b) * (s - c));",changed the calculation (for example + to - or * to /),killed
+71,official,21,"area = (double) Math.round(area * 100) / 100;",changed the calculation (for example + to - or * to /),killed
+71,official,21,"area = (double) Math.round(area * 100) / 100;",changed the calculation (for example + to - or * to /),killed
+71,official,16,"if (a + b <= c || a + c <= b || b + c <= a) {",made one condition always false,killed
+71,official,16,"if (a + b <= c || a + c <= b || b + c <= a) {",made one condition always false,killed
+71,official,16,"if (a + b <= c || a + c <= b || b + c <= a) {",made one condition always false,survived
+71,official,17,"return -1;",returned 0 instead,killed
+71,official,22,"return area;",returned 0 instead,killed
 124,official,38,"if (month < 1 || month > 12) {",moved the boundary (< to <= or > to >=),killed
 124,official,38,"if (month < 1 || month > 12) {",moved the boundary (< to <= or > to >=),survived
 124,official,41,"if (Arrays.asList(1, 3, 5, 7, 8, 10, 12).contains(month) && (day < 1 || day > 31)) {",moved the boundary (< to <= or > to >=),killed
@@ -61,3 +83,34 @@ problem,tests,line,code,change,result
 124,official+improved,45,"return false;",returned true instead,killed
 124,official+improved,48,"return false;",returned true instead,killed
 124,official+improved,52,"return false;",returned true instead,killed
+160,official,34,"for (int i = ops.size() - 1; i >= 0; i--) {",moved the boundary (< to <= or > to >=),killed
+160,official,41,"for (int i = 0; i < ops.size(); i++) {",moved the boundary (< to <= or > to >=),killed
+160,official,54,"for (int i = 0; i < ops.size(); i++) {",moved the boundary (< to <= or > to >=),killed
+160,official,46,"i--;",changed ++ to -- or -- to ++,survived
+160,official,51,"i--;",changed ++ to -- or -- to ++,killed
+160,official,59,"i--;",changed ++ to -- or -- to ++,killed
+160,official,64,"i--;",changed ++ to -- or -- to ++,survived
+160,official,34,"for (int i = ops.size() - 1; i >= 0; i--) {",changed the calculation (for example + to - or * to /),killed
+160,official,36,"nums.set(i, (int) Math.round(Math.pow(nums.get(i), nums.get(i + 1))));",changed the calculation (for example + to - or * to /),killed
+160,official,37,"nums.remove(i + 1);",changed the calculation (for example + to - or * to /),killed
+160,official,43,"nums.set(i, nums.get(i) * nums.get(i + 1));",changed the calculation (for example + to - or * to /),killed
+160,official,43,"nums.set(i, nums.get(i) * nums.get(i + 1));",changed the calculation (for example + to - or * to /),killed
+160,official,44,"nums.remove(i + 1);",changed the calculation (for example + to - or * to /),killed
+160,official,48,"nums.set(i, nums.get(i) / nums.get(i + 1));",changed the calculation (for example + to - or * to /),killed
+160,official,48,"nums.set(i, nums.get(i) / nums.get(i + 1));",changed the calculation (for example + to - or * to /),killed
+160,official,49,"nums.remove(i + 1);",changed the calculation (for example + to - or * to /),killed
+160,official,56,"nums.set(i, nums.get(i) + nums.get(i + 1));",changed the calculation (for example + to - or * to /),killed
+160,official,56,"nums.set(i, nums.get(i) + nums.get(i + 1));",changed the calculation (for example + to - or * to /),killed
+160,official,57,"nums.remove(i + 1);",changed the calculation (for example + to - or * to /),killed
+160,official,61,"nums.set(i, nums.get(i) - nums.get(i + 1));",changed the calculation (for example + to - or * to /),killed
+160,official,61,"nums.set(i, nums.get(i) - nums.get(i + 1));",changed the calculation (for example + to - or * to /),killed
+160,official,62,"nums.remove(i + 1);",changed the calculation (for example + to - or * to /),killed
+160,official,35,"if (ops.get(i).equals(""**"")) {",made one condition always false,killed
+160,official,42,"if (ops.get(i).equals(""*"")) {",made one condition always false,killed
+160,official,47,"} else if (ops.get(i).equals(""/"")) {",made one condition always false,killed
+160,official,55,"if (ops.get(i).equals(""+"")) {",made one condition always false,killed
+160,official,60,"} else if (ops.get(i).equals(""-"")) {",made one condition always false,killed
+160,official,34,"for (int i = ops.size() - 1; i >= 0; i--) {",made one condition always false,killed
+160,official,41,"for (int i = 0; i < ops.size(); i++) {",made one condition always false,killed
+160,official,54,"for (int i = 0; i < ops.size(); i++) {",made one condition always false,killed
+160,official,67,"return nums.get(0);",returned 0 instead,killed
