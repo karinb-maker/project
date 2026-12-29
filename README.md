@@ -27,6 +27,6 @@ It reads the dataset and saves each problem (prompt, solution and tests) in `ext
 | `src/` | The code of the tool |
 | `lib/` | The Gson library |
 | `results/` | The output of the tool |
-| `report.txt`, `slides.txt`, `video.txt`, `pom.txt` | Placeholders for files that are still missing |
+| `DELETE_report.txt`, `DELETE_slides.txt`, `DELETE_video.txt`, `DELETE_pom.txt` | Placeholders for files that are still missing |
 
-The `.txt` files are placeholders in Hebrew. Each one says what goes there and what it should look like. Delete them before submission.
+The files that start with `DELETE_` are placeholders in Hebrew. Each one says what goes there and what it should look like. Delete them before submission.
